@@ -1,0 +1,4 @@
+[build]
+  base = "Scrim-s027ic2"
+  command = "npm install && npm run build"
+  publish = "dist"
